@@ -1,0 +1,1 @@
+# dot-env-lock-pre-commit
